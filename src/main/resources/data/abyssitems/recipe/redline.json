@@ -1,2 +1,0 @@
-{"type":"minecraft:crafting_shaped","pattern":["  N"," B ","B  "],"key":{"N":{"item":"minecraft:netherite_ingot"},"B":{"item":"minecraft:blaze_rod"}},
- "result":{"id":"abyssitems:redline","count":1,"components":{"minecraft:enchantments":{"levels":{"minecraft:sharpness":5,"minecraft:fire_aspect":2,"minecraft:looting":3}}}}}
