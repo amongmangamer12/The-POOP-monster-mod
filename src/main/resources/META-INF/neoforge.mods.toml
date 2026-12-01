@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="abyssitems"
+version="1.0.0"
+displayName="Abyssal Items"
+description='''Fan recreation of Abyss SMP mythic items: Reaper's Scythe / Envy, Mazeheart, Tusu's Crown, Sorhin's Wings, Gopg's Redline and the Tempest Bow.'''
+
+[[dependencies.abyssitems]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.abyssitems]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

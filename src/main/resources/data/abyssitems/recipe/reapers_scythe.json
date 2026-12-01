@@ -1,0 +1,2 @@
+{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"minecraft:netherite_sword"},{"item":"minecraft:nether_star"},{"item":"minecraft:wither_skeleton_skull"},{"item":"minecraft:wither_skeleton_skull"}],
+ "result":{"id":"abyssitems:reapers_scythe","count":1,"components":{"minecraft:enchantments":{"levels":{"minecraft:sharpness":5,"minecraft:sweeping_edge":3,"minecraft:looting":3}}}}}
