@@ -1,2 +1,0 @@
-{"type":"minecraft:crafting_shaped","pattern":["DND","GGG"],"key":{"D":{"item":"minecraft:diamond"},"N":{"item":"minecraft:nether_star"},"G":{"item":"minecraft:gold_block"}},
- "result":{"id":"abyssitems:scarlet_vow","count":1,"components":{"minecraft:enchantments":{"levels":{"minecraft:protection":4,"minecraft:fire_protection":4,"minecraft:blast_protection":4,"minecraft:projectile_protection":4,"minecraft:aqua_affinity":1,"minecraft:respiration":3}}}}}

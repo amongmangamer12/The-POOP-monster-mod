@@ -1,2 +1,0 @@
-{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"abyssitems:reapers_scythe"},{"item":"minecraft:nether_star"},{"item":"minecraft:wither_skeleton_skull"},{"item":"minecraft:wither_skeleton_skull"},{"item":"minecraft:soul_sand"},{"item":"minecraft:soul_sand"}],
- "result":{"id":"abyssitems:envy","count":1,"components":{"minecraft:enchantments":{"levels":{"minecraft:sharpness":5,"minecraft:sweeping_edge":3,"minecraft:looting":3}}}}}

@@ -1,2 +1,0 @@
-{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"minecraft:mace"},{"item":"minecraft:nether_star"},{"item":"minecraft:heavy_core"}],
- "result":{"id":"abyssitems:mazeheart","count":1,"components":{"minecraft:enchantments":{"levels":{"minecraft:density":5,"minecraft:wind_burst":1}}}}}

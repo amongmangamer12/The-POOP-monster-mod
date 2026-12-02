@@ -1,2 +1,0 @@
-{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"minecraft:elytra"},{"item":"minecraft:nether_star"},{"item":"minecraft:phantom_membrane"},{"item":"minecraft:phantom_membrane"},{"item":"minecraft:phantom_membrane"},{"item":"minecraft:phantom_membrane"}],
- "result":{"id":"abyssitems:wings_of_daedalus","count":1,"components":{"minecraft:enchantments":{"levels":{"minecraft:protection":4}}}}}
